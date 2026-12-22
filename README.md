@@ -4,7 +4,7 @@
 
 A humanist sans serif forked from **Carlito 1.103** by tyPoland Łukasz Dziedzic, with:
 
-- a redesigned **ß** in the long s + ezh (ſʒ) form, descending like ʒ, and a round-topped **ẞ** to match
+- a redesigned **ß** and **ẞ** in the form of [Zürich Sans](https://github.com/crweul/zurich-sans)
 - **Flemish & Dutch Ĳ ĳ** ligatures, with i + j joining automatically in Flemish & Dutch text
 - **Bulgarian** letterforms
 
@@ -18,8 +18,9 @@ with Calibri. Four styles: Regular, Italic, Bold, Bold Italic.
 
 ## ß and ẞ
 
-The small eszett is the long s joined to a ʒ that descends like the letter ʒ; the capital rises from its stem in
-one round arch.
+Both have the design of [Zürich Sans](https://github.com/crweul/zurich-sans), drawn in Carlito's strokes. The small
+eszett is a long s whose arch runs down a narrow neck into a round bowl; the capital rises from its stem into an
+even arch, with an S hanging from its right side.
 
 ![ß and ẞ in German words, with a pangram in the four styles](images/eszett.png)
 
