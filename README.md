@@ -21,7 +21,7 @@ with Calibri. Four styles: Regular, Italic, Bold, Bold Italic.
 
 Both have the design of [Zürich Sans](https://github.com/crweul/zurich-sans), drawn in Carlito's strokes. The small
 eszett is a long s whose arch runs down a narrow neck into a round bowl; the capital rises from its stem into an
-even arch, with an S hanging from its right side.
+arch, with a full S hanging from its right side.
 
 ![ß and ẞ in German words, with a pangram in the four styles](images/eszett.png)
 
