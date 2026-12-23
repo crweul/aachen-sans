@@ -5,10 +5,11 @@
 A humanist sans serif forked from **Carlito 1.103** by tyPoland Łukasz Dziedzic, with:
 
 - a redesigned **ß** and **ẞ** in the form of [Zürich Sans](https://github.com/crweul/zurich-sans)
+- smaller **dots** on i, j, ä, ü and every other dotted letter, in the size of Zürich Sans's
 - **Flemish & Dutch Ĳ ĳ** ligatures, with i + j joining automatically in Flemish & Dutch text
 - **Bulgarian** letterforms
 
-Every other glyph, all kerning and every advance width are Carlito's, so Aachen Sans stays metric-compatible
+Everything else, all kerning and every advance width are Carlito's, so Aachen Sans stays metric-compatible
 with Calibri. Four styles: Regular, Italic, Bold, Bold Italic.
 
 **[Preview and download Aachen Sans](https://crweul.github.io/aachen-sans/)** ·
